@@ -15,7 +15,7 @@ L’objectif est de prendre en main **Spring Boot**, pratiquer **Git Flow** et p
 
 ---
 
-## 🔧 Prérequis
+##  Prérequis
 
 - Java + Spring Boot installé 
 - Accès à deux repos **privés** pour votre équipe: frontend et backend.  
