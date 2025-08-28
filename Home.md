@@ -142,9 +142,9 @@ Chaque feature correspond à une branche `feature/<nom>`.
 - Respecter Git Flow et workflow PR.  
 
 ---
-'''
-## 7. Schéma simplifié du Git Flow
 
+## 7. Schéma simplifié du Git Flow
+```
 main ──────────────●─────────────  
         \  
          develop ──●──●──●────────  
@@ -152,7 +152,7 @@ main ──────────────●──────────
                   feature1  
                   feature2  
 
-'''
+```
 ---
 
 ## 8. Validation du labo
