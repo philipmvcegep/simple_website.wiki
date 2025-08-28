@@ -68,7 +68,7 @@ Chaque feature correspond à une branche `feature/<nom>`.
 ---
 
 ### Feature 1 : Initialisation projet Spring Boot
-- Créer un projet Spring Boot minimal avec **Spring Web** et Maven.  
+- Créer un projet Spring Boot minimal avec **Spring Web** et Maven: https://start.spring.io/ 
 - Ajouter la structure `Application.java`.  
 - Ajouter dépendances nécessaires pour le futur CRUD et la connexion frontend.  
 - Branche : `feature/init-springboot`  
@@ -142,7 +142,7 @@ Chaque feature correspond à une branche `feature/<nom>`.
 - Respecter Git Flow et workflow PR.  
 
 ---
-
+'''
 ## 7. Schéma simplifié du Git Flow
 
 main ──────────────●─────────────  
@@ -152,6 +152,7 @@ main ──────────────●──────────
                   feature1  
                   feature2  
 
+'''
 ---
 
 ## 8. Validation du labo
