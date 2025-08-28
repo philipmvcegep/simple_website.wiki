@@ -108,6 +108,8 @@ git rebase -i HEAD~3
 pick abc123 feature1: ajout ligne1
 pick def456 feature1: ajout ligne2
 pick ghi789 typo ligne3
+
+Astuce pour éditer dans VIM: https://devhints.io/vim
 ```
 
 ### Modifications possibles
