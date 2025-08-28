@@ -1,16 +1,17 @@
-# Labo Git Avancé – 1h
+# Git Avancé 
 
-## 🔹 Objectifs
+## Objectifs
 - Rebase et interactive rebase (squash, reword, edit…)
 - Cherry-pick
 - Rollback (reset / revert)
 - Merge et résolution de conflits
 - Visualisation avancée de l’historique
 - Staging par morceaux et stash
+- Résolution de merge conflicts
 
 ---
 
-## 📁 Structure des fichiers
+## Structure des fichiers
 ```
 git-labo/
 │
@@ -176,7 +177,7 @@ git merge feature2
 
 # Guide Git – Résolution des conflits de merge
 
-## 1️⃣ Quand survient un conflit
+## Quand survient un conflit
 - Git ne peut pas fusionner automatiquement deux branches parce que **les mêmes lignes d’un fichier ont été modifiées** dans les deux branches.
 - Git marque les fichiers en conflit avec des marqueurs spéciaux :
 ```
@@ -193,7 +194,7 @@ git status
 
 ---
 
-## 2️⃣ Options pour gérer les conflits
+## Options pour gérer les conflits
 
 ### a) Résolution manuelle
 1. Ouvrir le fichier et choisir ce qu’on garde.
@@ -239,15 +240,14 @@ git merge --abort
 
 ---
 
-## 3️⃣ Astuces
+## Astuces
 - Toujours vérifier avec `git diff` ce qui est en conflit.
 - Tester les fichiers après résolution avant de committer.
 - Ne jamais oublier de `git add` après avoir résolu un conflit.
 - Pour limiter les conflits dans le futur : utiliser `git pull --rebase` pour un historique linéaire.
 
 ---
-
-💡 Résumé rapide :
+Résumé rapide :
 | Situation | Commande |
 |-----------|---------|
 | Prendre notre version | `git checkout --ours <fichier>` |
