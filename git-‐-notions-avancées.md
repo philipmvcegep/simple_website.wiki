@@ -4,10 +4,9 @@
 - Rebase et interactive rebase (squash, reword, edit…)
 - Cherry-pick
 - Rollback (reset / revert)
-- Merge et résolution de conflits
 - Visualisation avancée de l’historique
 - Staging par morceaux et stash
-- Résolution de merge conflicts
+- Résolution de merge conflicts avancée
 
 ---
 
@@ -157,22 +156,6 @@ git checkout main
 # git revert <commit-hash>
 ```
 
----
-
-## Merge & conflits – `05_merge.sh`
-**Concept** : Combiner deux branches. Les conflits se produisent si les mêmes lignes sont modifiées dans plusieurs branches.
-
-```bash
-#!/bin/bash
-cd advanced-git-lab
-git checkout main
-git merge feature2
-
-# Si conflit :
-# git status
-# git add <file_resolu>
-# git merge --continue
-```
 
 ## Commandes utiles expliquées
 
