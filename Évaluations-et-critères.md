@@ -32,7 +32,7 @@
 - Utilisation de Lombok pour les getter-setter
 
 
-Évaluation par les pairs (20%):
+#### 5. Évaluation par les pairs (20%):
 - Formulaire à soumettre par chacun des membres de l'équipe.
 - 8 points par personne à distribuer, pour un maximum de 10.
 - Ces points servent à mesurer la contribution de chaque personne dans l'équipe.
