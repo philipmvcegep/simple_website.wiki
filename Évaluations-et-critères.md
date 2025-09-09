@@ -34,7 +34,7 @@
 
 #### 5. Évaluation par les pairs (20%):
 - Formulaire à soumettre par chacun des membres de l'équipe.
-- 8 points par personne à distribuer, pour un maximum de 10.
+- Maximum de 8 points par personne à distribuer, pour un maximum de 10 pour une personne.
 - Ces points servent à mesurer la contribution de chaque personne dans l'équipe.
 - Exemple: Mathieu 5, Florence 10, Jean 9.
 
