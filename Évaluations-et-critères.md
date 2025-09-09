@@ -3,7 +3,11 @@
 ## Travail pratique 1
 ### Date: Vendredi 19 septembre 23:59
 
-Critères d'évaluation: 
+#### Détails: 
+- Faire un merge de la branche dev vers la branche prod pour la remise. 
+- Les laboratoires 1 et 2 sont inclus dans cette évaluation.
+
+### Critères d'évaluation: 
 #### 1. Git (25%)
 - Bonne branche pour chaque feature, bug, hotfix.
 - Bonne gestion des conflits
@@ -20,6 +24,7 @@ Critères d'évaluation:
 - Tests de service (CRUD des séries, ajout à l'historique et recherche par genre)
 - Tests de controller (statut des endpoints REST, tests sur les données)
 - Utilisation de Maven pour l'exécution des tests
+
 
 #### 4. Pipeline CI-CD, boilerplate code (10%)
 - Bonne installation de Jenkins
