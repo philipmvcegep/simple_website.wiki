@@ -10,3 +10,6 @@ Avec Docker
 À venir
 # Pull requests
 Vidéo à venir
+
+# Refactoring de code (design patterns, clean code, etc.)
+https://refactoring.guru/design-patterns/java
