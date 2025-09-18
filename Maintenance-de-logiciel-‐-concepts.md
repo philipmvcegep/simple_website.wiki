@@ -147,7 +147,40 @@
 - Livrer du logiciel rapidement et de high availability
 
 
-## 10 Autres notions utiles pour Agile / maintenance
+## 10  MVP (Minimum Viable Product) et MVP Roadmap
+
+### MVP : Définition
+- **Minimum Viable Product** → produit avec **le minimum de fonctionnalités permettant de valider une idée** auprès des utilisateurs.
+- Objectif : tester rapidement, apprendre et ajuster avant d’investir dans un produit complet.
+- Permet de réduire le risque et de concentrer l’effort sur ce qui apporte de la valeur.
+
+### Principes clés
+- **Livraison rapide** → produire une version utilisable en peu de temps.
+- **Focus sur la valeur** → ne coder que les fonctionnalités essentielles pour les utilisateurs.
+- **Feedback utilisateur** → recueillir des retours réels pour améliorer le produit.
+- **Itérations courtes** → évoluer par petites versions successives.
+
+###  MVP Roadmap
+- **Étape 1 : Identifier le problème et les utilisateurs**  
+  - Définir clairement le besoin principal que le MVP va résoudre.
+- **Étape 2 : Définir le scope minimal**  
+  - Lister les fonctionnalités absolument nécessaires pour tester l’idée.
+- **Étape 3 : Construire le MVP**  
+  - Développement rapide et livraison aux utilisateurs.
+- **Étape 4 : Collecter le feedback**  
+  - Analyse des retours pour comprendre ce qui fonctionne et ce qui doit changer.
+- **Étape 5 : Prioriser et itérer**  
+  - Ajouter ou ajuster les fonctionnalités dans les prochaines versions.
+- **Étape 6 : Décider de l’évolution**  
+  - Continuer à développer, pivoter ou abandonner selon les résultats.
+
+### Essence de MVP
+- Tester rapidement une idée avec **le minimum de fonctionnalités**.
+- Apprendre des utilisateurs et **itérer efficacement**.
+- Réduire le risque et concentrer les efforts sur la valeur réelle.
+
+
+## 11 Autres notions utiles pour Agile / maintenance
 - Sprint Review / Demo → Montrer le résultat aux parties prenantes.
 - Sprint Retrospective → Analyse de ce qui a bien/mal fonctionné, amélioration continue.
 - Définition of Done (DoD) → Critères pour qu’une story soit considérée terminée.
