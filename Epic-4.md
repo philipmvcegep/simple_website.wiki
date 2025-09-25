@@ -9,9 +9,9 @@
   - Possibilité de créer un container bidon, de le voir et de le supprimer.
 
 ### Tâche 1.2 : Préparer l’image Docker standard
-- 📝 Créer un Dockerfile pour installer Maven, JDK et Jenkins.
+- 📝 Créer un Dockerfile pour installer Maven, JDK et Git.
 - ✅ Critères d’acceptation :
-  - Image Ubuntu construite avec Maven, JDK et Jenkins.
+  - Image Ubuntu construite avec Maven, JDK et Git.
   - Test de build et lancement de container réussi.
 
 ### Tâche 1.3 : Automatisation Makefile
