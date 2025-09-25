@@ -34,8 +34,11 @@ WORKDIR /app
 COPY . .
 RUN ./mvnw clean package -DskipTests
 CMD ["java", "-jar", "target/monapp.jar"]
+```
+
 
 ## Exemple makefile
+```makefile
 IMAGE_NAME=monapp
 CONTAINER_NAME=monapp-container
 
@@ -55,4 +58,4 @@ stop:
 test:
 	docker run --rm $(IMAGE_NAME) mvn clean test
 
-restart: stop build run
+```
