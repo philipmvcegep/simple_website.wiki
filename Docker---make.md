@@ -59,3 +59,5 @@ test:
 	docker run --rm $(IMAGE_NAME) mvn clean test
 
 ```
+
+Tutoriel complet: https://docs.docker.com/get-started/docker-overview/
