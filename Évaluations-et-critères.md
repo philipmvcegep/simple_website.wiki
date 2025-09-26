@@ -1,6 +1,6 @@
-# Travaux pratiques
+# Remises du travail
 
-## Travail pratique 1
+## Remise 1
 ### Date: Vendredi 19 septembre 23:59
 
 #### Détails: 
@@ -41,4 +41,6 @@
 Bonus (10%):
 - Améliorations au frontend (UI-UX, navigation, look moderne)
 - Amélioration de l'algorithme de recommandation
+
+
 
