@@ -2,7 +2,7 @@
 correction de la remise 1.
 
 ### Vendredi 17 octobre, 23:59: 
-REMISE (Epics 3-4-5) (15%)
+REMISE (Epics 3-4) (15%)
 
 
 ----------------------------------------
