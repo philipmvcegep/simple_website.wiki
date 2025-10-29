@@ -11,7 +11,7 @@ relâche
 
 
 -----------------------------------------
-### Jeudi 23 octobre: 
+### Jeudi 30 octobre: 
 Mini-test 2 (5%)
 
 ### Lundi 3 novembre: 
