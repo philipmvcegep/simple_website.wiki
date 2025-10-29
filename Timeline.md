@@ -18,7 +18,7 @@ Mini-test 2 (5%)
 Date limite d'abandon des cours
 
 ### Vendredi 14 novembre, 23:59: 
-REMISE (Epics 6-7-8) (20%)
+REMISE TP3 (20%)
 
 ### Jeudi 20 novembre: 
 Mini-test 3 (5%)
@@ -28,13 +28,9 @@ Mini-test 4 (5%)
 
 
 ------------------------------------------------
-### Mercredi 17 décembre: 
-Épreuve uniforme de français
+### Jeudi 11 décembre
+Examen théorique final (10%)
 
 ### 19 décembre, 23:59: 
-REMISE FINALE (20%)
-
-
----------------------------------------------
-Date de l'examen théorique (10%) final à confirmer.
+REMISE TP4 (20%)
 
