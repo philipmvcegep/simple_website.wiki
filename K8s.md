@@ -31,7 +31,7 @@ spec:
 
 1. Créer un pod à partir du fichier pod.yaml (kubectl apply), que vous nommez 
 
-1. Lister les pods dans votre namespace (kubectl get nodes)
+1. Lister les pods dans votre namespace (kubectl get pods)
 
 1. Q1: Qu’arrive-t-il quand on essaie de voir les pods pour tous les namespaces?
 
