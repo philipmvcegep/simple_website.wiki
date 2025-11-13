@@ -1,4 +1,4 @@
-# K8s
+# Pods
 
 Un **Pod** est l'unité de déploiement la plus petite et la plus fondamentale dans Kubernetes. Il représente un ou plusieurs conteneurs (par exemple, Docker) qui partagent le même espace réseau, le même stockage et le même cycle de vie.
 
